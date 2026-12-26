@@ -7,5 +7,6 @@ export default function robots(): MetadataRoute.Robots {
       userAgent: "*",
       allow: "/",
     },
+    host: "https://kanak-portfolio-lake.vercel.app",
   };
 }

@@ -15,6 +15,7 @@ const geistMono = Geist_Mono({
 
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://kanak-portfolio-lake.vercel.app"),
   title: {
     default: "Kanak Chouhan | Software Developer",
     template: "%s | Kanak Chouhan",
